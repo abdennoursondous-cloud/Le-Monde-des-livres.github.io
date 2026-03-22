@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Le Monde des Livres</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Barre de navigation -->
+  <nav>
+    <h1>Le Monde des Livres</h1>
+    <ul>
+      <li><a href="#accueil">Accueil</a></li>
+      <li><a href="#romans">Romans</a></li>
+      <li><a href="#science">Science</a></li>
+      <li><a href="#fantasy">Fantasy</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Section Accueil -->
+  <section id="accueil" class="hero">
+    <h2>Bienvenue dans Le Monde des Livres</h2>
+    <p>Découvrez nos collections et commandez facilement.</p>
+  </section>
+
+  <!-- Catalogue -->
+  <section id="romans">
+    <h2>Romans</h2>
+    <div class="catalogue">
+      <div class="livre">
+        <img src="images/throne.jpg" alt="Throne of glass">
+        <h3>Roman Mystére</h3>
+        <p>Prix: 120 MAD</p>
+        <button>Acheter</button>
+      </div>
+      <div class="livre">
+        <img src="images/potter.jpg" alt="Harry Potter">
+        <h3>Roman Fantasie</h3>
+        <p>Prix: 95 MAD</p>
+        <button>Acheter</button>
+      </div>
+    </div>
+  </section>
+<!-- Section Science -->
+<section id="science">
+  <h2>Science</h2>
+  <div class="catalogue">
+    <div class="livre">
+      <img src="images/univers.jpg" alt="Science 1">
+      <h3>Les Mystères de l’Univers</h3>
+      <p>Prix: 150 MAD</p>
+      <button>Acheter</button>
+    </div>
+    <div class="livre">
+      <img src="images/Biologie.jpg" alt="Science 2">
+      <h3>Biologie Moderne</h3>
+      <p>Prix: 110 MAD</p>
+      <button>Acheter</button>
+    </div>
+  </div>
+</section>
+
+<!-- Section Fantasy -->
+<section id="fantasy">
+  <h2>Fantasy</h2>
+  <div class="catalogue">
+    <div class="livre">
+      <img src="images/dragon.jpg" alt="Fantasy 1">
+      <h3>Le Royaume des Dragons</h3>
+      <p>Prix: 130 MAD</p>
+      <button>Acheter</button>
+    </div>
+    <div class="livre">
+      <img src="images/etoile.jpg" alt="Fantasy 2">
+      <h3>Le Livre des étoiles</h3>
+      <p>Prix: 95 MAD</p>
+      <button>Acheter</button>
+    </div>
+  </div>
+</section>
+  <!-- Formulaire -->
+  <section id="contact">
+    <h2>Contactez-nous</h2>
+    <form>
+      <label>Nom:</label>
+      <input type="text" name="nom" required>
+      <label>Email:</label>
+      <input type="email" name="email" required>
+      <label>Message:</label>
+      <textarea name="message" required></textarea>
+      <button type="submit">Envoyer</button>
+    </form>
+  </section>
+</body>
+</html>

@@ -1,0 +1,66 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Barre de navigation */
+nav {
+  background: #333;
+  color: white;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+nav ul li a {
+  color: White;
+  text-decoration: none;
+}
+
+/* Section accueil avec image de fond */
+.hero {
+  background: url('images/good.jpg') no-repeat center center/cover;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+/* Catalogue */
+.catalogue {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+.livre {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+.livre img {
+  width: 150px;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Formulaire */
+form {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  margin: auto;
+}
+form input, form textarea {
+  margin-bottom: 10px;
+  padding: 8px;
+}
+form button {
+  background: #333;
+  color: white;
+  padding: 10px;
+  border: none;
+}
